@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LaraGuard — Free Laravel Health Audits, Fixed Upgrades &amp; Care Plans</title>
+  <meta name="description" content="Fixed-price Laravel upgrades, dependency cleanups, and monthly Care Plans for UK/US agencies and SaaS teams. Start with a free 48-hour Laravel Health Audit." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">Lara<span>Guard</span></a>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="nav" id="main-nav">
+        <a href="#offers">Services &amp; Pricing</a>
+        <a href="#audit-tool">Instant Check</a>
+        <a href="#agencies">For Agencies</a>
+        <a href="#payments">Payments</a>
+        <a href="#request-audit" class="btn btn-sm">Request Free Audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <div class="lifecycle-pill">
+          <span>Official PHP &amp; Laravel Lifecycles:</span>
+          <strong>PHP 8.2 security ends <span id="php82-countdown">Dec 31, 2026</span></strong> &bull;
+          <strong>Laravel 12 security ends <span id="l12-countdown">Feb 24, 2027</span></strong>
+        </div>
+
+        <h1>Keep Legacy Laravel Apps Current — Without Pulling Your Team Off Client Work.</h1>
+        <p class="subtitle">
+          Dedicated Laravel maintenance, fixed-price version upgrades (Laravel 10/11/12 &rarr; 13 + PHP 8.4), and monthly Care Plans for UK/US digital agencies and SaaS teams.
+        </p>
+
+        <div class="ten-sec-strip" aria-label="How LaraGuard works in three steps">
+          <div class="strip-step">
+            <span class="step-num">1</span>
+            <div>
+              <strong>Free Health Audit ($0)</strong>
+              <small>48-hour read-only repo/dependency report. Zero obligation.</small>
+            </div>
+          </div>
+          <div class="strip-step">
+            <span class="step-num">2</span>
+            <div>
+              <strong>Fixed-Price Upgrade ($450–$3,200)</strong>
+              <small>Clean branch PR + smoke tests + 14-day regression warranty.</small>
+            </div>
+          </div>
+          <div class="strip-step">
+            <span class="step-num">3</span>
+            <div>
+              <strong>Monthly Care Plan ($249–$499/mo)</strong>
+              <small>Automated weekly CVE scans, patching &amp; monthly health digest.</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#request-audit" class="btn btn-primary">Request Free 48h Audit</a>
+          <a href="sample-audit.html" class="btn btn-outline">View Sample Audit Report</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="offers" class="section alt-bg">
+      <div class="container">
+        <h2>Clear Offers &amp; Introductory Pricing</h2>
+        <p class="section-lead">Straightforward fixed pricing benchmarked below standard UK/US agency retainers—ideal for direct teams or white-label agency overflow.</p>
+
+        <div class="pricing-grid">
+          <article class="price-card">
+            <div class="tier-label">Offer 1 &bull; 48-Hour Turnaround</div>
+            <h3>Free Laravel Health Audit</h3>
+            <div class="price">$0 <span>/ £0</span></div>
+            <p class="price-note">Read-only review of <code>composer.json</code>/<code>composer.lock</code> or repo.</p>
+            <ul>
+              <li>Official PHP &amp; Laravel EOL timeline check</li>
+              <li>Abandoned package &amp; Composer dependency map</li>
+              <li>Migration hazards (Carbon 3, UUIDv7, legacy Kernel)</li>
+              <li>Test-suite coverage review &amp; fixed-price upgrade options</li>
+              <li>Shareable HTML/Markdown report — keep it either way</li>
+            </ul>
+            <a href="#request-audit" class="btn btn-outline full-width" data-select-offer="Free Laravel Health Audit ($0)">Request Free Audit</a>
+          </article>
+
+          <article class="price-card featured">
+            <div class="tier-label">Offer 2 &bull; Fixed-Scope Project</div>
+            <h3>One-Time Maintenance &amp; Upgrade</h3>
+            <div class="price">$450 – $3,200 <span>intro fixed</span></div>
+            <p class="price-note">50% deposit, 50% on passing CI Pull Request. No hourly surprises.</p>
+            <ul>
+              <li><strong>Dependency &amp; PHP Cleanup:</strong> $450–$750 (2–3 days)</li>
+              <li><strong>Single Major Hop (e.g., L12 &rarr; L13):</strong> $950–$1,600 (3–5 days)</li>
+              <li><strong>Multi-Hop Legacy Upgrade:</strong> $1,800–$3,200 (7–14 days)</li>
+              <li>Dedicated feature branch PR + baseline Pest/PHPUnit smoke tests</li>
+              <li>14-day regression warranty on upgrade-introduced issues</li>
+            </ul>
+            <a href="#request-audit" class="btn btn-primary full-width" data-select-offer="One-Time Maintenance & Upgrade">Scope an Upgrade</a>
+          </article>
+
+          <article class="price-card">
+            <div class="tier-label">Offer 3 &bull; Recurring Retainer</div>
+            <h3>Monthly Laravel Care Plan</h3>
+            <div class="price">$249 – $499 <span>/month</span></div>
+            <p class="price-note">Month-to-month, cancel anytime. Agency wholesale from $199/mo per app.</p>
+            <ul>
+              <li><strong>Essential ($249/mo / £199/mo):</strong> Weekly automated CVE scans, minor/patch PRs, monthly Health Digest + 3 hrs/mo buffer</li>
+              <li><strong>Growth ($499/mo / £399/mo):</strong> Everything in Essential + 8 hrs/mo active bug fixes, staging QA &amp; same-day response</li>
+              <li>Automated GitHub Actions CI installed in your repo</li>
+              <li>Zero lock-in — your team retains full Git ownership</li>
+            </ul>
+            <a href="#request-audit" class="btn btn-outline full-width" data-select-offer="Monthly Laravel Care Plan">Inquire About Care Plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="audit-tool" class="section">
+      <div class="container">
+        <h2>Instant Browser-Only <code>composer.json</code> Check</h2>
+        <p class="section-lead">Runs 100% inside your browser — nothing is uploaded or stored. Paste any Laravel <code>composer.json</code> or use the quick selector below.</p>
+
+        <div class="calc-grid">
+          <div class="panel">
+            <h3>Option A: Quick Stack Selector</h3>
+            <form id="risk-form" class="calc-form">
+              <label>
+                Current PHP Version
+                <select id="php-version">
+                  <option value="8.0">PHP 8.0 or older (Expired)</option>
+                  <option value="8.1">PHP 8.1 (Security ended Dec 2025)</option>
+                  <option value="8.2" selected>PHP 8.2 (Security ends Dec 31, 2026)</option>
+                  <option value="8.3">PHP 8.3 (Security until Dec 2027)</option>
+                  <option value="8.4">PHP 8.4 (Active until Dec 2028)</option>
+                </select>
+              </label>
+
+              <label>
+                Current Laravel Version
+                <select id="laravel-version">
+                  <option value="9">Laravel 9 or older (Expired)</option>
+                  <option value="10">Laravel 10 (Security ended Feb 2025)</option>
+                  <option value="11" selected>Laravel 11 (Security ended Mar 2026)</option>
+                  <option value="12">Laravel 12 (Security ends Feb 24, 2027)</option>
+                  <option value="13">Laravel 13 (Active until Mar 2028)</option>
+                </select>
+              </label>
+
+              <label>
+                Automated Test Coverage
+                <select id="test-coverage">
+                  <option value="none" selected>None / Minimal (&lt;5 tests)</option>
+                  <option value="partial">Partial critical-path tests</option>
+                  <option value="strong">Strong Pest / PHPUnit CI suite</option>
+                </select>
+              </label>
+
+              <label>
+                Engagement Type
+                <select id="buyer-type">
+                  <option value="direct" selected>Direct Team / SaaS</option>
+                  <option value="agency">UK / US Digital Agency (White-Label)</option>
+                </select>
+              </label>
+            </form>
+
+            <hr class="divider" />
+            <h3>Option B: Paste <code>composer.json</code> (Local Only)</h3>
+            <textarea id="composer-input" rows="5" placeholder='Paste your composer.json here to auto-detect PHP, Laravel &amp; legacy packages...'></textarea>
+            <div class="inline-actions">
+              <button type="button" id="scan-composer-btn" class="btn btn-sm">Analyze Locally</button>
+              <button type="button" id="load-sample-btn" class="btn btn-sm btn-ghost">Load Sample Legacy File</button>
+            </div>
+            <p id="composer-parse-msg" class="tiny-note" aria-live="polite"></p>
+          </div>
+
+          <div class="panel calc-output" id="calc-output">
+            <div class="grade-row">
+              <span class="grade-pill" id="out-grade">Grade D</span>
+              <span class="score-text" id="out-score">Risk Score: 64/100</span>
+            </div>
+            <h3 id="out-headline">Upgrade Recommended</h3>
+            <ul class="out-list" id="out-bullets"></ul>
+            <div class="estimate-box">
+              <div>
+                <small>Recommended First Step</small>
+                <strong id="out-step1">Free 48-Hour Laravel Health Audit ($0)</strong>
+              </div>
+              <div>
+                <small>Estimated Fixed-Scope Execution</small>
+                <strong id="out-sprint">$1,800 – $3,200 intro fixed (7–14 business days)</strong>
+              </div>
+            </div>
+            <div class="code-block compact">
+              <pre><code id="cli-snippet">composer require --dev laraguard/audit
+vendor/bin/laraguard-audit . --format=markdown</code></pre>
+              <button type="button" id="copy-cli" class="btn btn-sm">Copy CLI</button>
+            </div>
+            <p class="tiny-note"><a href="https://github.com/tahoormalik/laraguard-audit" target="_blank" rel="noopener noreferrer" style="color:#38bdf8;">Inspect open-source CLI on GitHub</a> &bull; <a href="sample-audit.html" style="color:#38bdf8;">View full sample audit report</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="agencies" class="section alt-bg">
+      <div class="container agency-box">
+        <div>
+          <div class="tier-label">For Small UK &amp; US Digital Agencies</div>
+          <h2>Silent White-Label Maintenance &amp; Upgrade Capacity</h2>
+          <p>
+            Keep your senior engineers focused on billable client builds while we handle legacy Laravel upgrades, dependency maintenance, and weekly security PRs quietly behind your brand under NDA.
+          </p>
+          <ul class="check-list">
+            <li>Work directly inside your GitHub/GitLab pull request workflow</li>
+            <li>Clear UK (GMT) and US East (EST) overlap hours</li>
+            <li>Resellable fixed wholesale pricing — start with one free client repo audit</li>
+          </ul>
+        </div>
+        <div class="agency-cta">
+          <h3>Agency Wholesale Summary</h3>
+          <p><strong>Free Audit:</strong> $0 (branded for your client)</p>
+          <p><strong>Single-Hop Upgrade:</strong> from $950 fixed</p>
+          <p><strong>Multi-App Care Plan:</strong> $199/mo per app (2+ apps)</p>
+          <a href="#request-audit" class="btn btn-primary full-width" data-select-offer="Agency White-Label Partnership">Test Us on One Repo</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="payments" class="section">
+      <div class="container">
+        <h2>International Payments via Payoneer (USD Invoicing)</h2>
+        <p class="section-lead">Simple, invoice-first B2B billing for UK, US, and international clients. No online card checkout is charged before written scope approval.</p>
+
+        <div class="payment-grid">
+          <div class="panel">
+            <div class="tier-label">Accepted Payment Method</div>
+            <h3>Payoneer (USD Invoices)</h3>
+            <p>All paid maintenance, upgrade, and Care Plan engagements are billed in <strong>USD</strong> via <strong>Payoneer</strong>. You do not need a Payoneer account to settle an approved invoice.</p>
+            <ul class="check-list">
+              <li><strong>Free Health Audits ($0):</strong> No payment or billing details required.</li>
+              <li><strong>One-Time Projects:</strong> 50% deposit before work starts; 50% upon passing CI Pull Request delivery.</li>
+              <li><strong>Monthly Care Plans ($249 / $499):</strong> Issued as manual monthly USD invoices with 7 days' advance notice—no unexpected automatic card charges.</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <div class="tier-label">How Payment Works</div>
+            <h3>3-Step Invoice Instructions</h3>
+            <ol class="pay-steps">
+              <li><strong>Confirm Scope:</strong> Approve your fixed-price Statement of Work or Care Plan tier.</li>
+              <li><strong>Receive USD Invoice:</strong> We send a numbered LaraGuard USD invoice (<code>INV-YYYY-NNN</code>) with private Payoneer payment request or USD transfer instructions for your approved engagement.</li>
+              <li><strong>Pay &amp; Confirm:</strong> Settle via your eligible Payoneer payment option (bank transfer, ACH, or card depending on country/Payoneer eligibility) and receive a written Paid Receipt.</li>
+            </ol>
+            <div class="inline-actions" style="margin-top:16px;">
+              <a href="#request-audit" class="btn btn-primary" data-select-offer="Request a Payoneer USD Invoice">Pay via Payoneer (Request Invoice)</a>
+            </div>
+            <p class="tiny-note">For security, private receiving details are never published online and are provided only on approved individual invoices.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="request-audit" class="section alt-bg">
+      <div class="container request-wrap">
+        <div class="request-header">
+          <h2>Request Your Free 48-Hour Laravel Health Audit</h2>
+          <p class="section-lead">Fill out the 30-second scope form below to generate a ready-to-send audit brief (or submit directly via email/booking link once configured).</p>
+        </div>
+
+        <form id="audit-request-form" class="panel request-form" novalidate>
+          <div class="form-row">
+            <label>
+              Your Name *
+              <input type="text" id="req-name" required placeholder="Alex Taylor" />
+            </label>
+            <label>
+              Agency or Company *
+              <input type="text" id="req-company" required placeholder="Northstar Digital" />
+            </label>
+          </div>
+          <div class="form-row">
+            <label>
+              Work Email *
+              <input type="email" id="req-email" required placeholder="alex@agency.co.uk" />
+            </label>
+            <label>
+              Interested Offer
+              <select id="req-offer">
+                <option value="Free Laravel Health Audit ($0)">Free Laravel Health Audit ($0)</option>
+                <option value="One-Time Maintenance & Upgrade">One-Time Maintenance &amp; Upgrade</option>
+                <option value="Monthly Laravel Care Plan">Monthly Laravel Care Plan</option>
+                <option value="Agency White-Label Partnership">Agency White-Label Partnership</option>
+                <option value="Request a Payoneer USD Invoice">Request a Payoneer USD Invoice</option>
+              </select>
+            </label>
+          </div>
+          <label>
+            Current Laravel / PHP Version &amp; Main Maintenance Headache *
+            <textarea id="req-notes" rows="3" required placeholder="e.g., 3 client repos on Laravel 10/11 and PHP 8.2 needing clean upgrades with minimal downtime..."></textarea>
+          </label>
+
+          <div class="inline-actions">
+            <button type="submit" class="btn btn-primary">Generate Audit Brief</button>
+            <a id="direct-email-link" class="btn btn-outline hidden" href="#request-audit">Open in Email Client</a>
+            <a id="booking-link" class="btn btn-outline hidden" target="_blank" rel="noopener noreferrer" href="#request-audit">Book 15-Min Call</a>
+          </div>
+          <p id="form-error" class="error-msg" aria-live="polite"></p>
+        </form>
+
+        <div id="brief-output-box" class="panel brief-box hidden">
+          <div class="grade-row">
+            <strong>Your Audit Request Brief Is Ready</strong>
+            <div class="inline-actions">
+              <button type="button" id="copy-brief-btn" class="btn btn-sm">Copy Brief</button>
+              <button type="button" id="download-brief-btn" class="btn btn-sm btn-ghost">Download .txt</button>
+            </div>
+          </div>
+          <pre id="brief-preview" class="brief-pre"></pre>
+          <p class="tiny-note">Send this brief via LinkedIn DM or email to receive your free 48-hour Laravel Health Audit or request a numbered Payoneer USD invoice for an approved scope. All paid work is invoiced individually via Payoneer.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 LaraGuard &mdash; Laravel Health Audits, Upgrades &amp; Care Plans.</span>
+      <span>Lifecycle dates sourced directly from official php.net &amp; laravel.com documentation.</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

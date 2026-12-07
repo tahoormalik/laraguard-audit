@@ -1,0 +1,37 @@
+{
+    "name": "laraguard/audit",
+    "description": "Zero-dependency CLI scanner for PHP & Laravel End-of-Life (EOL) compliance, abandoned dependencies, and Laravel 13 / PHP 8.4 upgrade risk scoring.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "php",
+        "upgrade",
+        "eol",
+        "security",
+        "audit",
+        "migration",
+        "composer"
+    ],
+    "require": {
+        "php": "^8.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LaraGuard\\Audit\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LaraGuard\\Audit\\Tests\\": "tests/"
+        }
+    },
+    "bin": [
+        "bin/laraguard-audit"
+    ],
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
